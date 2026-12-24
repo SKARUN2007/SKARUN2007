@@ -24,16 +24,29 @@
 
 ---
 
-### Featured Projects
+### Featured Open-Source Projects
 
 | Project | Stack | Highlights |
 |---|---|---|
-| [**LearnMora**](https://github.com/SKARUN2007/LearnMora) | `TypeScript` `AI` `Full-Stack` | AI-driven learning & career architect with automated skill-gap analysis and course/degree discovery. |
+| [**LearnMora**](https://github.com/SKARUN2007/LearnMora) · [Live](https://learn-mora.vercel.app) | `TypeScript` `AI` `Next.js` | AI-driven learning & career architect with automated skill-gap analysis and course/degree discovery. |
 | [**MakkalSaantru (`HACK-CODE`)**](https://github.com/SKARUN2007/HACK-CODE) | `TypeScript` `AI` `CivicTech` | **3rd Prize @ ANVESHAN'26** — AI-assisted, human-verified civic issue reporting & public-work verification platform. |
-| [**Spam Intelligence Suite**](https://github.com/SKARUN2007/spam-intelligence-suite) | `Python` `ML` `TF-IDF` `Security` | Real-time email threat & phishing forensics platform using Voting Ensemble ML, header analysis, and PDF audit reports. |
+| [**Spam Intelligence Suite**](https://github.com/SKARUN2007/spam-intelligence-suite) · [Live](https://spam-intelligence-suite.vercel.app) | `Python` `ML` `TF-IDF` `Security` | Real-time email threat & phishing forensics platform using Voting Ensemble ML, header analysis, and PDF audit reports. |
 | [**Smart Campus Navigation**](https://github.com/SKARUN2007/smart-campus-navigation-system) | `Next.js` `TypeScript` `PostgreSQL` `Prisma` | Interactive SVG campus map with Dijkstra/A\* shortest-path routing, facilities directory, and admin portal. |
 | [**Banking Race Condition Study**](https://github.com/SKARUN2007/banking-race-condition-project) | `C11` `POSIX Threads` `Mutex` `Semaphores` | Operating Systems project investigating concurrent race conditions and synchronization primitives. |
 | [**Votex Chain**](https://github.com/SKARUN2007/votexchain-blockchain) | `JavaScript` `Blockchain` `SHA-256` | Tamper-resistant decentralized voting system with cryptographic hashing and transparent audit trails. |
+
+---
+
+### Additional Engineering, Hackathon & Client Projects
+
+- **Autonomous Material Movement & Delivery System (AMR)** — Decentralized priority-aware fleet coordination for deadlock-free smart warehouse navigation *(HORIZON XT 2026 — 3rd Prize)*.
+- **OD Letter Digitalization Platform** — Full-stack multi-level On-Duty approval portal (Student → Mentor → HOD → Principal) built with Firebase Auth, Hosting & Realtime Database.
+- **OORINAI (ஊரிணை)** — AI-powered rural voice & opportunity network connecting agricultural resources, machinery, handicrafts, and local entrepreneurs *(VIKSITTHON 2026 — Top 40 / 600)*.
+- **STOCKPREDICTOR QuantX** — Quantitative stock analysis dashboard combining LSTM neural networks with RSI, SMA, EMA, and MACD indicators *(Python, Deep Learning)*.
+- **SmartExpiry POS** — Java & JDBC retail POS with batch-level expiry tracking, FEFO stock handling, automated near-expiry discounts, and waste analytics.
+- **HEAT-SAFE** — Compact wearable early-warning pin concept for passive heat-stress monitoring *(IMAGINE X Ideathon 2026 — 1st Prize)*.
+- **CryptoVault** — High-entropy password generation and encryption security dashboard *(JavaScript, Cryptography)*.
+- **Client Web Projects** — Responsive business platform for *Sendhur Murugan Professional Service* (`React.js`) and custom storefront for a streetwear brand (`Shopify / Liquid`).
 
 ---
 
