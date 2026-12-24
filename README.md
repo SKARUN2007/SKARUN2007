@@ -1,12 +1,12 @@
 <div align="center">
 
-# Hi, I'm SK Arun Amuthan 👋
+# SK Arun Amuthan
 
 **CSE Undergraduate @ SRM TRP Engineering College · Founder @ LearnMora AI · NVIDIA 6G Developer Program Member**
 
 *Building scalable software systems, applied AI platforms, cybersecurity tools, and embedded solutions.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arun-amuthan/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/arun-amuthan/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arun.amuthan2007@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SKARUN2007)
 
@@ -16,11 +16,11 @@
 
 ### About Me
 
-- 🚀 **Founder & Team Lead** at **LearnMora AI** — building an AI-driven learning and career discovery platform bridging academics and industry.
-- 📡 **Member, NVIDIA 6G Developer Program** — exploring AI-native wireless networks, AI-RAN, NVIDIA AI Aerial, and GPU-accelerated computing.
-- 💻 **Multi-Domain Engineering Experience** — Web Development Intern (**Prodigy InfoTech**), AI Intern (**Codec Technologies**), C++ Intern (**Pinnacle Labs**), and Embedded Systems / ARM Cortex-M4 / FPGA / IoT / PCB Intern (**Pantech.AI**).
-- 🌐 **Community & Leadership** — **IEEE** & **ACM** Student Member · **MyGov Campus Ambassador** · Content Coordinator, Data Alchemist Club · **First Dan Black Belt** (Isshinryu Karate).
-- 🎯 Preparing for **GATE & UPSC**, combining deep technical rigor with systems thinking and public-impact problem solving.
+- **Founder & Team Lead** at **LearnMora AI** — building an AI-driven learning and career discovery platform bridging academics and industry.
+- **Member, NVIDIA 6G Developer Program** — exploring AI-native wireless networks, AI-RAN, NVIDIA AI Aerial, and GPU-accelerated computing.
+- **Multi-Domain Engineering Experience** — Web Development Intern (**Prodigy InfoTech**), AI Intern (**Codec Technologies**), C++ Intern (**Pinnacle Labs**), and Embedded Systems / ARM Cortex-M4 / FPGA / IoT / PCB Intern (**Pantech.AI**).
+- **Community & Leadership** — **IEEE** & **ACM** Student Member · **MyGov Campus Ambassador** · Content Coordinator, Data Alchemist Club · **First Dan Black Belt** (Isshinryu Karate).
+- **Academic Focus** — Preparing for **GATE & UPSC**, combining deep technical rigor with systems thinking and public-impact problem solving.
 
 ---
 
@@ -29,7 +29,7 @@
 | Project | Stack | Highlights |
 |---|---|---|
 | [**LearnMora**](https://github.com/SKARUN2007/LearnMora) | `TypeScript` `AI` `Full-Stack` | AI-driven learning & career architect with automated skill-gap analysis and course/degree discovery. |
-| [**MakkalSaantru (`HACK-CODE`)**](https://github.com/SKARUN2007/HACK-CODE) | `TypeScript` `AI` `CivicTech` | 🥉 **3rd Prize @ ANVESHAN'26** — AI-assisted, human-verified civic issue reporting & public-work verification platform. |
+| [**MakkalSaantru (`HACK-CODE`)**](https://github.com/SKARUN2007/HACK-CODE) | `TypeScript` `AI` `CivicTech` | **3rd Prize @ ANVESHAN'26** — AI-assisted, human-verified civic issue reporting & public-work verification platform. |
 | [**Spam Intelligence Suite**](https://github.com/SKARUN2007/spam-intelligence-suite) | `Python` `ML` `TF-IDF` `Security` | Real-time email threat & phishing forensics platform using Voting Ensemble ML, header analysis, and PDF audit reports. |
 | [**Smart Campus Navigation**](https://github.com/SKARUN2007/smart-campus-navigation-system) | `Next.js` `TypeScript` `PostgreSQL` `Prisma` | Interactive SVG campus map with Dijkstra/A\* shortest-path routing, facilities directory, and admin portal. |
 | [**Banking Race Condition Study**](https://github.com/SKARUN2007/banking-race-condition-project) | `C11` `POSIX Threads` `Mutex` `Semaphores` | Operating Systems project investigating concurrent race conditions and synchronization primitives. |
@@ -39,17 +39,18 @@
 
 ### Hackathons & Honors
 
+- 🥇 **1st Prize** — *IMAGINE X Ideathon 2026* (SRM TRP Engineering College) · *HEAT-SAFE Passive Heat-Stress Early Warning Pin*
 - 🥉 **3rd Prize (₹15,000)** — *HORIZON XT 2026* (36-Hr National Deep-Tech Hackathon, SRM TRP) · Decentralized AMR Fleet Coordination (`Team ERROR 404`)
 - 🥉 **3rd Prize / 2nd Runner-Up (₹7,000)** — *ANVESHAN'26* (Amrita Cyber Nation, Amrita Vishwa Vidyapeetham Chennai) · *MakkalSaantru* (`Team Hack & Code`)
-- 🥇 **1st Prize** — *IMAGINE X Ideathon 2026* (SRM TRP Engineering College) · *HEAT-SAFE Passive Heat-Stress Early Warning Pin*
 - 🏆 **Top 40 / 600 Teams** — *VIKSITTHON 2026* (State-Level 24-Hr Hackathon, KIT Coimbatore & ISTE TN) · *OORINAI Rural Voice & Opportunity Network*
-- 💚 **Selected Member** — *NVIDIA 6G Developer Program* (Dec 2026)
+- **Selected Member** — *NVIDIA 6G Developer Program* (Dec 2026)
 
 ---
 
 ### Tech Stack
 
 **Languages**
+
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -59,14 +60,16 @@
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **AI, ML & Data**
+
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-111827?style=flat-square&logo=anthropic&logoColor=white)
-![AWS GenAI](https://img.shields.io/badge/AWS_GenAI-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![AWS GenAI](https://img.shields.io/badge/AWS_GenAI-232F3E?style=flat-square)
 ![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
 **Web, Cloud & Distributed Systems**
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
@@ -76,6 +79,7 @@
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 
 **Embedded, Hardware & Security**
+
 ![ARM Cortex-M4](https://img.shields.io/badge/ARM_Cortex--M4-0091BD?style=flat-square&logo=arm&logoColor=white)
 ![FPGA](https://img.shields.io/badge/FPGA_(VHDL_%2F_Vivado)-E01F27?style=flat-square&logo=amd&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino_%2F_ESP32-00979D?style=flat-square&logo=arduino&logoColor=white)
