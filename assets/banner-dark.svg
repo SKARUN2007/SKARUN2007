@@ -1,0 +1,51 @@
+<svg width="850" height="210" viewBox="0 0 850 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="850" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0" y1="24" x2="0" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="849" height="209" rx="12" fill="url(#bg-dark)" stroke="#30363D"/>
+  <rect x="1" y="1" width="848" height="208" rx="11.5" fill="url(#grid-dark)"/>
+
+  <g opacity="0.22" stroke="#38BDF8" stroke-width="1.2">
+    <line x1="680" y1="48" x2="745" y2="82"/>
+    <line x1="745" y1="82" x2="805" y2="54"/>
+    <line x1="745" y1="82" x2="720" y2="146"/>
+    <line x1="720" y1="146" x2="792" y2="158"/>
+    <line x1="805" y1="54" x2="792" y2="158"/>
+    <circle cx="680" cy="48" r="3.5" fill="#38BDF8"/>
+    <circle cx="745" cy="82" r="4.5" fill="#6366F1"/>
+    <circle cx="805" cy="54" r="3.5" fill="#38BDF8"/>
+    <circle cx="720" cy="146" r="3.5" fill="#6366F1"/>
+    <circle cx="792" cy="158" r="3.5" fill="#38BDF8"/>
+  </g>
+
+  <rect x="32" y="34" width="4" height="142" rx="2" fill="url(#accent-dark)"/>
+
+  <text x="54" y="54" fill="#38BDF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.2">COMPUTER SCIENCE  ·  APPLIED AI  ·  SYSTEMS ENGINEERING</text>
+  <text x="54" y="96" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0.4">SK Arun Amuthan</text>
+  <text x="54" y="126" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">CSE @ SRM TRP Engineering College  ·  Founder @ LearnMora AI  ·  NVIDIA 6G Developer Program</text>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">
+    <rect x="54" y="146" width="112" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="110" y="163" text-anchor="middle" fill="#E2E8F0">Applied AI &amp; ML</text>
+
+    <rect x="176" y="146" width="136" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="244" y="163" text-anchor="middle" fill="#E2E8F0">Full-Stack Systems</text>
+
+    <rect x="322" y="146" width="112" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="378" y="163" text-anchor="middle" fill="#E2E8F0">Cybersecurity</text>
+
+    <rect x="444" y="146" width="128" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="508" y="163" text-anchor="middle" fill="#E2E8F0">Embedded &amp; 6G</text>
+  </g>
+</svg>
